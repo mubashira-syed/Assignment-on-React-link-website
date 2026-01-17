@@ -1,0 +1,87 @@
+h2{
+  
+    margin-top: 300px;
+   
+    color: orange;
+}
+.navbar{
+    position: relative;
+    top: 1px;
+    background-color: rgb(214, 112, 22);
+    padding: 10px;
+    font-size: 24px;
+    font-weight: bold;
+    color: black;
+}
+.d-block{
+    height: 500px;
+    width: 800px;
+}
+.imgcrousels{
+    display: flex;
+}
+.aboutmebigdiv{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    
+}
+.aboutmeimgdiv1{
+    height: 400px;
+    width: 300px;
+    background-image: url(https://seran.com.pk/cdn/shop/files/1_b865ee9a-ed2b-475f-a2a8-9c416e120eac_2048x2048.png?v=1766733582);
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.3s ease;
+}
+.aboutmeimgdiv1:hover{
+    background-image: url(https://seran.com.pk/cdn/shop/files/3_6c467fbe-292a-4e1e-920d-649fe2e0b7a9_2048x2048.png?v=1766733612);
+    /* transform: scale(1.1);
+    transition: transform 0.3s ease; */
+
+}
+
+.aboutmeimgdiv2{
+    height: 400px;
+    width: 300px;
+    background-image: url(https://seran.com.pk/cdn/shop/files/1_ea5ca77b-c1d3-4f6f-a7e2-7145c99a109a_2048x2048.png?v=1766735892);
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.3s ease;
+}
+.aboutmeimgdiv2:hover{
+    background-image: url(https://seran.com.pk/cdn/shop/files/4_70e8306b-f430-4e84-8293-e4f04f10cea2_2048x2048.png?v=1766735938);
+    /* transform: scale(1.1);
+    transition: transform 0.3s ease; */
+
+}
+
+.aboutmeimgdiv3{
+    height: 400px;
+    width: 300px;
+    background-image: url(https://seran.com.pk/cdn/shop/files/1_992399ee-faec-46a8-aaf3-60ea7ba27959_2048x2048.jpg?v=1764316245);
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.3s ease;
+}
+.aboutmeimgdiv3:hover{
+    background-image: url(https://seran.com.pk/cdn/shop/files/4_36022235-1ca9-4036-b047-e1008b53047a_2048x2048.jpg?v=1764316288);
+    /* transform: scale(1.1);
+    transition: transform 0.3s ease; */
+
+}
+
+.aboutmeimgdiv4{
+    height: 400px;
+    width: 300px;
+    background-image: url(https://seran.com.pk/cdn/shop/files/1_3ab72eab-f338-4d0a-897b-eac2f2dfff8a_2048x2048.png?v=1756894287);
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.3s ease;
+}
+.aboutmeimgdiv4:hover{
+    background-image: url(https://seran.com.pk/cdn/shop/files/4_c0051f63-8714-445f-97c4-77674f55c909_2048x2048.png?v=1756894668);
+    /* transform: scale(1.1);
+    transition: transform 0.3s ease; */
+
+}
